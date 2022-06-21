@@ -1,0 +1,3 @@
+https://miro.com/welcomeonboard/aUNBcDlGOVhraUN0TmxlSzk1aW9XamtKYjZwVjRnZ01zdWV4eVJ3YmpLeEdialcxemdySnRPSnBVMGdTdmN4WXwzMDc0NDU3MzU5NTQ3OTkwNjI5?share_link_id=775836448829 
+
+Пишем свои мысли
