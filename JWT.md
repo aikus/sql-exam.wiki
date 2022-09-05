@@ -22,4 +22,4 @@
 
 Регистрация:
 
-curl.exe -i -X POST -H "Content-Type: application/json" -d '{\"email\":\"test@test.test\",\"agreeTerms\":1,\"fio\":\"Test\",\"plainPassword\":\"password\"}' http://localhost/api/register
+`curl.exe -i -X POST -H "Content-Type: application/json" -d '{\"email\":\"test@test.test\",\"agreeTerms\":1,\"fio\":\"Test\",\"plainPassword\":\"password\"}' http://localhost/api/register`
